@@ -304,7 +304,7 @@
       "athletics": {
         "source": "athletics",
         "url": "https://www.ccnyathletics.com/sports/womens-soccer/roster",
-        "asOf": "2026-12-01T00:18:55Z"
+        "asOf": "2026-12-02T08:47:32Z"
       }
     }
   },
@@ -1059,7 +1059,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://www.ccnyathletics.com/sports/womens-soccer/roster",
-      "asOf": "2026-12-01T00:18:55Z"
+      "asOf": "2026-12-02T08:47:32Z"
     }
   },
   "rosterHistory": {
@@ -2942,7 +2942,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://www.ccnyathletics.com/sports/womens-soccer/schedule",
-      "asOf": "2026-12-01T00:18:55Z"
+      "asOf": "2026-12-02T08:47:32Z"
     }
   },
   "commitments": [],
@@ -3025,7 +3025,7 @@
     "_meta": {
       "source": "news",
       "url": "https://www.ccnyathletics.com/sports/womens-soccer/archives",
-      "asOf": "2026-12-01T00:19:03Z"
+      "asOf": "2026-12-02T08:47:42Z"
     }
   },
   "camps": {
@@ -3047,14 +3047,14 @@
       {
         "source": "camps",
         "url": "https://www.ccnyathletics.com/sports/2019/4/17/coming-soon-camps-and-clinics.aspx",
-        "asOf": "2026-12-01T00:19:07Z"
+        "asOf": "2026-12-02T08:47:47Z"
       }
     ]
   },
   "curated": {},
   "commitmentsByYear": {},
   "_build": {
-    "builtAt": "2026-12-01T00:35:12Z",
+    "builtAt": "2026-12-02T09:00:19Z",
     "completeness": 0.78,
     "sections": {
       "school": true,
@@ -3068,12 +3068,18 @@
       "news": true
     },
     "stale": [],
-    "failed": [],
+    "failed": [
+      {
+        "collector": "soccerwire",
+        "error": "HTTP 521 for https://www.soccerwire.com/wp-json/v1/elastic-proxy/soccerwirecom-post-1/_search",
+        "at": "2026-12-02T08:47:36Z"
+      }
+    ],
     "skipped": [
       {
         "collector": "tds",
         "reason": "tds: no TopDrawerSoccer team id in the registry (set ids.tdsClgId + ids.tdsSlug)",
-        "at": "2026-12-01T00:18:55Z"
+        "at": "2026-12-02T08:47:32Z"
       },
       {
         "collector": "wikipedia",

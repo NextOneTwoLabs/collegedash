@@ -288,7 +288,7 @@
       "athletics": {
         "source": "athletics",
         "url": "https://athletics.desales.edu/sports/womens-soccer/roster",
-        "asOf": "2026-12-01T00:19:28Z"
+        "asOf": "2026-12-02T08:48:04Z"
       }
     }
   },
@@ -1267,7 +1267,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://athletics.desales.edu/sports/womens-soccer/roster",
-      "asOf": "2026-12-01T00:19:28Z"
+      "asOf": "2026-12-02T08:48:04Z"
     }
   },
   "rosterHistory": {
@@ -3375,7 +3375,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://athletics.desales.edu/sports/womens-soccer/schedule",
-      "asOf": "2026-12-01T00:19:28Z"
+      "asOf": "2026-12-02T08:48:04Z"
     }
   },
   "commitments": [
@@ -3428,8 +3428,21 @@
     }
   ],
   "news": {
-    "recruiting": [],
+    "recruiting": [
+      {
+        "title": "Former Bulldog Makayla Issakhani Signs with Miramar Rangers",
+        "url": "https://athletics.desales.edu/news/2026/12/1/womens-soccer-former-bulldog-makayla-issakhani-signs-with-miramar-rangers.aspx",
+        "date": "2026-12-01",
+        "recruiting": true
+      }
+    ],
     "latest": [
+      {
+        "title": "Former Bulldog Makayla Issakhani Signs with Miramar Rangers",
+        "url": "https://athletics.desales.edu/news/2026/12/1/womens-soccer-former-bulldog-makayla-issakhani-signs-with-miramar-rangers.aspx",
+        "date": "2026-12-01",
+        "recruiting": true
+      },
       {
         "title": "Crampton and Pacheco Named CSC Academic All-District",
         "url": "https://athletics.desales.edu/news/2026/11/24/womens-soccer-crampton-and-pacheco-named-csc-academic-all-district.aspx",
@@ -3495,18 +3508,12 @@
         "url": "https://athletics.desales.edu/news/2026/10/17/womens-soccer-downs-kings-college-pa-2-0-on-senior-day.aspx",
         "date": "2026-10-17",
         "recruiting": false
-      },
-      {
-        "title": "Women's Soccer Downs Arcadia University, 1-0, in MAC Freedom Action",
-        "url": "https://athletics.desales.edu/news/2026/10/14/womens-soccer-downs-arcadia-university-1-0-in-mac-freedom-action.aspx",
-        "date": "2026-10-14",
-        "recruiting": false
       }
     ],
     "_meta": {
       "source": "news",
       "url": "https://athletics.desales.edu/sports/womens-soccer/archives",
-      "asOf": "2026-12-01T00:19:34Z"
+      "asOf": "2026-12-02T08:48:08Z"
     }
   },
   "camps": {
@@ -3522,13 +3529,13 @@
     "hostRefused": false,
     "parsed": false,
     "unreadable": null,
-    "newsScanned": 29,
+    "newsScanned": 30,
     "items": [],
     "_meta": [
       {
         "source": "camps",
         "url": "https://register.ryzer.com/camp.cfm?id=331769",
-        "asOf": "2026-12-01T00:19:35Z"
+        "asOf": "2026-12-02T08:48:09Z"
       }
     ]
   },
@@ -3537,7 +3544,7 @@
     "2027": 1
   },
   "_build": {
-    "builtAt": "2026-12-01T00:35:12Z",
+    "builtAt": "2026-12-02T09:00:19Z",
     "completeness": 0.89,
     "sections": {
       "school": true,
@@ -3551,12 +3558,18 @@
       "news": true
     },
     "stale": [],
-    "failed": [],
+    "failed": [
+      {
+        "collector": "soccerwire",
+        "error": "HTTP 521 for https://www.soccerwire.com/wp-json/v1/elastic-proxy/soccerwirecom-post-1/_search",
+        "at": "2026-12-02T08:48:05Z"
+      }
+    ],
     "skipped": [
       {
         "collector": "tds",
         "reason": "tds: no TopDrawerSoccer team id in the registry (set ids.tdsClgId + ids.tdsSlug)",
-        "at": "2026-12-01T00:19:28Z"
+        "at": "2026-12-02T08:48:04Z"
       },
       {
         "collector": "wikipedia",

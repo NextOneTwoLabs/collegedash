@@ -297,7 +297,7 @@
       "athletics": {
         "source": "athletics",
         "url": "https://www.cortlandreddragons.com/sports/womens-soccer/roster",
-        "asOf": "2026-12-01T00:19:13Z"
+        "asOf": "2026-12-02T08:47:43Z"
       }
     }
   },
@@ -1465,7 +1465,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://www.cortlandreddragons.com/sports/womens-soccer/roster",
-      "asOf": "2026-12-01T00:19:13Z"
+      "asOf": "2026-12-02T08:47:43Z"
     }
   },
   "rosterHistory": {
@@ -3698,13 +3698,19 @@
     "_meta": {
       "source": "athletics",
       "url": "https://www.cortlandreddragons.com/sports/womens-soccer/schedule",
-      "asOf": "2026-12-01T00:19:13Z"
+      "asOf": "2026-12-02T08:47:43Z"
     }
   },
   "commitments": [],
   "news": {
     "recruiting": [],
     "latest": [
+      {
+        "title": "Women's Soccer, Men's Soccer, Champions: Ten Cortland Soccer Players Earn CSC Academic All-District Honors",
+        "url": "https://cortlandreddragons.com/news/2026/12/1/champions-ten-cortland-soccer-players-earn-csc-academic-all-district-honors.aspx",
+        "date": "2026-12-01",
+        "recruiting": false
+      },
       {
         "title": "Women's Soccer: Red Dragons Fall Short at William Smith in NCAA First Round, 2-1",
         "url": "https://cortlandreddragons.com/news/2026/11/14/womens-soccer-red-dragons-fall-short-at-william-smith-in-ncaa-first-round-2-1.aspx",
@@ -3770,18 +3776,12 @@
         "url": "https://cortlandreddragons.com/news/2026/10/24/womens-soccer-cortland-clinches-sunyac-top-seed-with-5-0-win-over-plattsburgh.aspx",
         "date": "2026-10-24",
         "recruiting": false
-      },
-      {
-        "title": "Women's Soccer: Cortland Clinches SUNYAC West Division Title with 5-0 Win at Morrisville",
-        "url": "https://cortlandreddragons.com/news/2026/10/21/womens-soccer-cortland-clinches-sunyac-west-division-title-with-5-0-win-at-morrisville.aspx",
-        "date": "2026-10-21",
-        "recruiting": false
       }
     ],
     "_meta": {
       "source": "news",
       "url": "https://www.cortlandreddragons.com/sports/womens-soccer/archives",
-      "asOf": "2026-12-01T00:19:19Z"
+      "asOf": "2026-12-02T08:47:53Z"
     }
   },
   "camps": {
@@ -3797,20 +3797,20 @@
     "hostRefused": false,
     "parsed": true,
     "unreadable": null,
-    "newsScanned": 41,
+    "newsScanned": 42,
     "items": [],
     "_meta": [
       {
         "source": "camps",
         "url": "https://www.cortlandreddragons.com/sports/2020/2/6/2023-suny-cortland-summer-sports-camps.aspx",
-        "asOf": "2026-12-01T00:19:21Z"
+        "asOf": "2026-12-02T08:47:56Z"
       }
     ]
   },
   "curated": {},
   "commitmentsByYear": {},
   "_build": {
-    "builtAt": "2026-12-01T00:35:12Z",
+    "builtAt": "2026-12-02T09:00:19Z",
     "completeness": 0.78,
     "sections": {
       "school": true,
@@ -3824,12 +3824,18 @@
       "news": true
     },
     "stale": [],
-    "failed": [],
+    "failed": [
+      {
+        "collector": "soccerwire",
+        "error": "HTTP 521 for https://www.soccerwire.com/wp-json/v1/elastic-proxy/soccerwirecom-post-1/_search",
+        "at": "2026-12-02T08:47:51Z"
+      }
+    ],
     "skipped": [
       {
         "collector": "tds",
         "reason": "tds: no TopDrawerSoccer team id in the registry (set ids.tdsClgId + ids.tdsSlug)",
-        "at": "2026-12-01T00:19:13Z"
+        "at": "2026-12-02T08:47:43Z"
       },
       {
         "collector": "wikipedia",
