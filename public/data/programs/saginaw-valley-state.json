@@ -280,7 +280,7 @@
       "athletics": {
         "source": "athletics",
         "url": "https://www.svsucardinals.com/sports/womens-soccer/roster",
-        "asOf": "2026-12-16T20:28:41Z"
+        "asOf": "2026-12-17T17:19:11Z"
       }
     }
   },
@@ -1313,7 +1313,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://www.svsucardinals.com/sports/womens-soccer/roster",
-      "asOf": "2026-12-16T20:28:41Z"
+      "asOf": "2026-12-17T17:19:11Z"
     }
   },
   "rosterHistory": {
@@ -3612,7 +3612,7 @@
     "_meta": {
       "source": "athletics",
       "url": "https://www.svsucardinals.com/sports/womens-soccer/schedule",
-      "asOf": "2026-12-16T20:28:41Z"
+      "asOf": "2026-12-17T17:19:11Z"
     }
   },
   "commitments": [
@@ -3790,7 +3790,7 @@
     "_meta": {
       "source": "news",
       "url": "https://www.svsucardinals.com/sports/womens-soccer/archives",
-      "asOf": "2026-12-16T20:28:49Z"
+      "asOf": "2026-12-17T17:19:38Z"
     }
   },
   "camps": {
@@ -3814,7 +3814,7 @@
       {
         "source": "camps",
         "url": "http://www.totalcamps.com/SVSUWOMENSSOCCERCAMPS",
-        "asOf": "2026-12-16T20:28:53Z"
+        "asOf": "2026-12-17T17:19:43Z"
       }
     ]
   },
@@ -3823,7 +3823,7 @@
     "2026": 2
   },
   "_build": {
-    "builtAt": "2026-12-16T20:47:12Z",
+    "builtAt": "2026-12-17T17:37:00Z",
     "completeness": 0.89,
     "sections": {
       "school": true,
@@ -3837,12 +3837,18 @@
       "news": true
     },
     "stale": [],
-    "failed": [],
+    "failed": [
+      {
+        "collector": "soccerwire",
+        "error": "Expecting value: line 1 column 1 (char 0)",
+        "at": "2026-12-17T17:19:33Z"
+      }
+    ],
     "skipped": [
       {
         "collector": "tds",
         "reason": "tds: no TopDrawerSoccer team id in the registry (set ids.tdsClgId + ids.tdsSlug)",
-        "at": "2026-12-16T20:28:41Z"
+        "at": "2026-12-17T17:19:11Z"
       },
       {
         "collector": "wikipedia",
