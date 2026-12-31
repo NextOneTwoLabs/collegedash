@@ -3915,7 +3915,7 @@
   "curated": {},
   "commitmentsByYear": {},
   "_build": {
-    "builtAt": "2026-12-30T18:49:45Z",
+    "builtAt": "2026-12-31T19:01:08Z",
     "completeness": 0.78,
     "sections": {
       "school": true,
@@ -3929,12 +3929,28 @@
       "news": true
     },
     "stale": [],
-    "failed": [],
+    "failed": [
+      {
+        "collector": "athletics",
+        "error": "giving up after 3 attempts: _StampingHTTPSPool(host='maroons.roanoke.edu', port=443): Max retries exceeded with url: /sports/womens-soccer/roster (Caused by ConnectTimeoutError(<_StampingHTTPSConnection(host='maroons.roanoke.edu', port=443) at 0x7f9e8e98ff80>, 'Connection to maroons.roanoke.edu time",
+        "at": "2026-12-31T18:53:53Z"
+      },
+      {
+        "collector": "camps",
+        "error": "giving up after 3 attempts: _StampingHTTPSPool(host='maroons.roanoke.edu', port=443): Max retries exceeded with url: /sports/womens-soccer/roster (Caused by ConnectTimeoutError(<_StampingHTTPSConnection(host='maroons.roanoke.edu', port=443) at 0x7f9e8f16d5b0>, 'Connection to maroons.roanoke.edu time",
+        "at": "2026-12-31T19:00:19Z"
+      },
+      {
+        "collector": "news",
+        "error": "giving up after 3 attempts: _StampingHTTPSPool(host='maroons.roanoke.edu', port=443): Max retries exceeded with url: /sports/womens-soccer/archives (Caused by ConnectTimeoutError(<_StampingHTTPSConnection(host='maroons.roanoke.edu', port=443) at 0x7f9ea43677d0>, 'Connection to maroons.roanoke.edu ti",
+        "at": "2026-12-31T18:57:06Z"
+      }
+    ],
     "skipped": [
       {
         "collector": "tds",
         "reason": "tds: no TopDrawerSoccer team id in the registry (set ids.tdsClgId + ids.tdsSlug)",
-        "at": "2026-12-30T18:44:19Z"
+        "at": "2026-12-31T18:53:53Z"
       },
       {
         "collector": "wikipedia",
